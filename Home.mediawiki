@@ -1,0 +1,7 @@
+Welcome to the ISS-pointer wiki!
+
+This is the top-level entry to the repositories containing
+* the [https://github.com/fcorthay/ISS-pointer-direction_calculator direction calculator] 
+* the [https://github.com/fcorthay/ISS-pointer-motors_control electronics for the motor control and the sensors read-in]
+* the [https://github.com/fcorthay/ISS-pointer-clockwork mechanical system]
+* the [https://github.com/fcorthay/ISS-pointer-test test system]
